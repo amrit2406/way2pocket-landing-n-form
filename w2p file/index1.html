@@ -1,0 +1,333 @@
+<!DOCTYPE html>
+<html lang="en" class="scroll-smooth">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Way2Pocket - Your Path to Financial Clarity</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;600;700;800&display=swap" rel="stylesheet">
+    <style>
+        /* Custom Font */
+        body {
+            font-family: 'Inter', sans-serif;
+        }
+        /* Custom styles for Hero Section */
+        .hero-bg {
+            background: linear-gradient(135deg, #0a1930 0%, #1e3a5f 50%, #2c5282 100%); /* Deep Navy to Medium Blue */
+        }
+        /* Section Background Alternation */
+        .bg-light-section {
+            background-color: #f0f5ff;
+        }
+        /* Stylish Section Title Underline */
+        .section-title::after {
+            content: '';
+            display: block;
+            width: 60px;
+            height: 4px;
+            background: linear-gradient(90deg, #1e3a5f, #38a169);
+            margin: 10px auto 0;
+            border-radius: 2px;
+        }
+        /* Custom button hover effect */
+        .btn-primary {
+            background: linear-gradient(135deg, #1e3a5f, #2c5282);
+            transition: all 0.3s ease;
+        }
+        .btn-primary:hover {
+            background: linear-gradient(135deg, #2c5282, #1e3a5f);
+            transform: translateY(-2px);
+            box-shadow: 0 10px 20px rgba(30, 58, 95, 0.3);
+        }
+        /* Card hover effect */
+        .card-hover {
+            transition: all 0.3s ease;
+        }
+        .card-hover:hover {
+            transform: translateY(-5px);
+            box-shadow: 0 15px 30px rgba(0, 0, 0, 0.1);
+        }
+        /* Navigation link animation */
+        .nav-link {
+            position: relative;
+        }
+        .nav-link::after {
+            content: '';
+            position: absolute;
+            width: 0;
+            height: 2px;
+            bottom: -5px;
+            left: 0;
+            background-color: #38a169;
+            transition: width 0.3s ease;
+        }
+        .nav-link:hover::after {
+            width: 100%;
+        }
+        /* Gold accent elements */
+        .gold-accent {
+            color: #d4af37;
+        }
+        .gold-bg {
+            background-color: #d4af37;
+        }
+        .gold-border {
+            border-color: #d4af37;
+        }
+        /* Money green elements */
+        .money-green {
+            color: #38a169;
+        }
+        .money-green-bg {
+            background-color: #38a169;
+        }
+        .money-green-border {
+            border-color: #38a169;
+        }
+    </style>
+</head>
+<body class="bg-gray-50 text-gray-800">
+
+    <header class="sticky top-0 z-50 bg-white shadow-xl">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="flex justify-between items-center py-4">
+                <a href="#hero" class="text-3xl font-extrabold text-blue-900 tracking-tighter">
+                    Way2<span class="text-gray-900">Pocket</span>
+                </a>
+                
+                <nav class="hidden md:flex space-x-8 text-base font-medium">
+                    <a href="#net-worth" class="nav-link text-gray-600 hover:text-blue-800 transition duration-200">Net Worth</a>
+                    <a href="#loan" class="nav-link text-gray-600 hover:text-blue-800 transition duration-200">Loan Analysis</a>
+                    <a href="#estate" class="nav-link text-gray-600 hover:text-blue-800 transition duration-200">Estate</a>
+                    <a href="#budget" class="nav-link text-gray-600 hover:text-blue-800 transition duration-200">Budget</a>
+                </nav>
+                
+                <a href="#personal-info" class="hidden md:inline-flex items-center justify-center px-6 py-2 border border-transparent text-base font-semibold rounded-full shadow-lg text-white btn-primary">
+                    Start Analysis
+                </a>
+            </div>
+        </div>
+    </header>
+
+    <section id="hero" class="hero-bg text-white py-24 sm:py-32">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 text-center">
+            <h1 class="text-6xl sm:text-7xl font-black tracking-tight leading-tight">
+                Achieve <span class="gold-accent">Financial Mastery</span>
+            </h1>
+            <p class="mt-6 text-xl sm:text-2xl font-light text-blue-100 max-w-4xl mx-auto">
+                Way2Pocket delivers a personalized, 10-point comprehensive financial roadmap—from **Net Worth** calculation to **Estate Planning**.
+            </p>
+            <div class="mt-10 space-x-6">
+                <a href="#personal-info" class="inline-flex items-center justify-center px-10 py-4 border border-transparent text-lg font-bold rounded-full text-blue-900 bg-white hover:bg-gray-100 transition duration-300 shadow-2xl transform hover:scale-105">
+                    Get Started Today
+                </a>
+            </div>
+        </div>
+    </section>
+
+    <section id="intro-assumption" class="py-20 bg-light-section">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <h2 class="section-title text-4xl font-extrabold text-center text-gray-900 mb-12">
+                Phase 1: Foundation Setting
+            </h2>
+            <div class="flex flex-col md:flex-row items-center gap-12">
+                <div class="md:w-1/2 card-hover">
+                    <h3 class="text-3xl font-bold text-blue-900 flex items-center mb-4">
+                        <span class="mr-3 text-4xl">1 & 2.</span> Introduction & Assumption
+                    </h3>
+                    <p class="text-lg text-gray-600 mb-4">
+                        Every great plan starts with a clear framework. We begin by outlining the scope of your financial journey and establishing the core economic and market assumptions that will guide your future projections.
+                    </p>
+                    <ul class="list-disc list-inside text-gray-600 space-y-2">
+                        <li>Defines planning timeline and goals.</li>
+                        <li>Establishes realistic inflation and return rates.</li>
+                        <li>Ensures a solid, transparent base for all subsequent analysis.</li>
+                    </ul>
+                </div>
+                <div class="md:w-1/2">
+                    <img src="http://googleusercontent.com/image_generation_content/0" alt="Team reviewing financial documents and setting assumptions" class="rounded-xl shadow-2xl border-4 border-blue-100 w-full">
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section id="personal-info" class="py-20 bg-white">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="flex flex-col md:flex-row-reverse items-center gap-12">
+                <div class="md:w-1/2 card-hover">
+                    <h3 class="text-3xl font-bold text-blue-900 flex items-center mb-4">
+                        <span class="mr-3 text-4xl">3.</span> Secure Personal Information
+                    </h3>
+                    <p class="text-lg text-gray-600 mb-4">
+                        Your privacy is paramount. This section securely captures your key demographic, employment, and family data—the crucial human element driving your financial plan.
+                    </p>
+                    <blockquote class="border-l-4 gold-border pl-4 italic text-gray-500">
+                        "The most critical input for a tailored plan is accurate personal context."
+                    </blockquote>
+                    <a href="#hero" class="mt-6 inline-flex text-blue-900 font-semibold hover:text-blue-700 transition duration-200">
+                        Review Privacy Commitment &rarr;
+                    </a>
+                </div>
+                <div class="md:w-1/2">
+                    <img src="http://googleusercontent.com/image_generation_content/1" alt="Woman securely entering data on a digital form" class="rounded-xl shadow-2xl border-4 border-blue-100 w-full">
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section id="net-worth" class="py-20 bg-light-section">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="flex flex-col md:flex-row items-center gap-12">
+                <div class="md:w-1/2 card-hover">
+                    <h3 class="text-3xl font-bold text-blue-900 flex items-center mb-4">
+                        <span class="mr-3 text-4xl">4.</span> True Net Worth Calculation
+                    </h3>
+                    <p class="text-lg text-gray-600 mb-4">
+                        Know your financial starting line. We rigorously calculate your Net Worth (Assets - Liabilities) providing a clear, accurate snapshot of your current financial standing.
+                    </p>
+                    <p class="text-lg text-gray-600 font-bold">
+                        Key Metric: Total Assets - Total Liabilities = Net Worth
+                    </p>
+                </div>
+                <div class="md:w-1/2">
+                    <img src="http://googleusercontent.com/image_generation_content/2" alt="Financial dashboard showing net worth statement and pie charts" class="rounded-xl shadow-2xl border-4 border-blue-100 w-full">
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section id="budget" class="py-20 bg-white">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="flex flex-col md:flex-row-reverse items-center gap-12">
+                <div class="md:w-1/2 card-hover">
+                    <h3 class="text-3xl font-bold text-blue-900 flex items-center mb-4">
+                        <span class="mr-3 text-4xl">9.</span> Dynamic Budget Planner
+                    </h3>
+                    <p class="text-lg text-gray-600 mb-4">
+                        Gain control over your daily spending and savings. Our planner helps you visualize cash flow, identify saving opportunities, and adhere to a realistic budget for long-term growth.
+                    </p>
+                    <ul class="list-disc list-inside text-gray-600 space-y-2">
+                        <li>Track income vs. expenses effortlessly.</li>
+                        <li>Identify "money leaks" and redirect funds to investments.</li>
+                        <li>Supports 50/30/20 and Zero-Based budgeting methods.</li>
+                    </ul>
+                </div>
+                <div class="md:w-1/2">
+                    <img src="http://googleusercontent.com/image_generation_content/3" alt="Close up of a budget tracking application on a tablet" class="rounded-xl shadow-2xl border-4 border-blue-100 w-full">
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section id="loan" class="py-20 bg-light-section">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <h2 class="section-title text-4xl font-extrabold text-center text-gray-900 mb-12">
+                Phase 2: Optimization & Risk Management
+            </h2>
+            <div class="flex flex-col md:flex-row items-center gap-12">
+                <div class="md:w-1/2 card-hover">
+                    <h3 class="text-3xl font-bold text-blue-900 flex items-center mb-4">
+                        <span class="mr-3 text-4xl">6.</span> Comprehensive Loan Analysis
+                    </h3>
+                    <p class="text-lg text-gray-600 mb-4">
+                        Don't let debt dictate your future. We analyze interest rates, terms, and repayment schedules to recommend the fastest, most cost-effective path to becoming debt-free.
+                    </p>
+                    <div class="flex space-x-4 mt-6">
+                        <span class="px-3 py-1 bg-red-100 text-red-700 text-sm font-medium rounded-full">Mortgage</span>
+                        <span class="px-3 py-1 bg-red-100 text-red-700 text-sm font-medium rounded-full">Credit Card</span>
+                        <span class="px-3 py-1 bg-red-100 text-red-700 text-sm font-medium rounded-full">Personal Loans</span>
+                    </div>
+                </div>
+                <div class="md:w-1/2">
+                    <img src="http://googleusercontent.com/image_generation_content/4" alt="Diagram showing various loan payment strategies and graphs" class="rounded-xl shadow-2xl border-4 border-blue-100 w-full">
+                </div>
+            </div>
+        </div>
+    </section>
+    
+    <section id="ratio" class="py-20 bg-white">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="flex flex-col md:flex-row-reverse items-center gap-12">
+                <div class="md:w-1/2 card-hover">
+                    <h3 class="text-3xl font-bold text-blue-900 flex items-center mb-4">
+                        <span class="mr-3 text-4xl">7.</span> Key Ratio & Interpretation
+                    </h3>
+                    <p class="text-lg text-gray-600 mb-4">
+                        Measure your financial vitality with professional metrics. We calculate ratios like debt-to-income and savings rate, comparing them against industry benchmarks and providing clear, easy-to-understand interpretations.
+                    </p>
+                    <ul class="list-disc list-inside text-gray-600 space-y-2">
+                        <li>Liquidity Ratios (Emergency Fund Health)</li>
+                        <li>Solvency Ratios (Long-term Debt Load)</li>
+                        <li>Performance Ratios (Investment Effectiveness)</li>
+                    </ul>
+                </div>
+                <div class="md:w-1/2">
+                    <img src="http://googleusercontent.com/image_generation_content/5" alt="Infographic showing financial ratios and benchmark comparisons" class="rounded-xl shadow-2xl border-4 border-blue-100 w-full">
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section id="estate" class="py-20 bg-light-section">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="flex flex-col md:flex-row items-center gap-12">
+                <div class="md:w-1/2 card-hover">
+                    <h3 class="text-3xl font-bold text-blue-900 flex items-center mb-4">
+                        <span class="mr-3 text-4xl">8.</span> Essential Estate Planning
+                    </h3>
+                    <p class="text-lg text-gray-600 mb-4">
+                        Protect your legacy and loved ones. This section guides you through the essential considerations for wills, trusts, and power of attorney, ensuring your assets are managed according to your wishes.
+                    </p>
+                    <p class="text-sm italic text-gray-500">
+                        *Note: Way2Pocket provides guidance, but always consult a legal professional for final documents.
+                    </p>
+                </div>
+                <div class="md:w-1/2">
+                    <img src="http://googleusercontent.com/image_generation_content/6" alt="Hand shaking over estate planning documents and a pen" class="rounded-xl shadow-2xl border-4 border-blue-100 w-full">
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section id="conclusion" class="py-24 bg-gradient-to-r from-blue-900 to-blue-700 text-white">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 text-center">
+            <h2 class="text-5xl font-black mb-4">
+                <span class="gold-accent">5.</span> Conclusion & Recommendations
+            </h2>
+            <p class="text-xl font-light max-w-3xl mx-auto mb-8">
+                This is where the plan comes to life. Receive a prioritized, actionable set of steps tailored to your goals, current financial standing, and calculated risk profile.
+            </p>
+            <a href="#personal-info" class="inline-flex items-center justify-center px-12 py-5 border border-transparent text-xl font-extrabold rounded-full shadow-2xl text-blue-900 bg-white hover:bg-gray-100 transition duration-300 transform hover:scale-105">
+                Download Your Full Report
+            </a>
+        </div>
+    </section>
+    
+    <section id="disclaimer" class="py-16 bg-gray-800 text-gray-300">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <h2 class="text-3xl font-bold text-center gold-accent mb-6">10. Disclaimer</h2>
+            <div class="max-w-4xl mx-auto text-center border-t border-b border-gray-700 py-6">
+                <p class="text-lg italic mb-4">
+                    **IMPORTANT NOTICE:** Way2Pocket is a financial planning and analysis **tool**, not a licensed financial advisor, lawyer, or certified public accountant. The information provided is for educational and informational purposes only. You must consult with your own licensed professionals (financial advisor, attorney, or tax expert) before implementing any strategies derived from this analysis. We are not liable for decisions based solely on the output of this tool.
+                </p>
+                <p class="text-sm font-semibold text-gray-400">
+                    By using this service, you acknowledge and agree to the terms outlined in this disclaimer.
+                </p>
+            </div>
+        </div>
+    </section>
+
+    <footer class="bg-gray-900 text-white py-8">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 text-center">
+            <p class="text-xl font-extrabold money-green">Way2Pocket</p>
+            <p class="mt-2 text-sm text-gray-500">
+                &copy; <span id="currentYear"></span> Way2Pocket. All rights reserved.
+            </p>
+        </div>
+    </footer>
+
+    <script>
+        document.getElementById('currentYear').textContent = new Date().getFullYear();
+    </script>
+</body>
+</html>

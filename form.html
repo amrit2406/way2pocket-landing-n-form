@@ -1,0 +1,563 @@
+<!DOCTYPE html>
+<html lang="en" class="scroll-smooth">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Way2Pocket - Your Path to Financial Clarity</title>
+    <script src="https://cdn.jsdelivr.net/npm/@tailwindcss/browser@4"></script>
+
+    <!-- Font and icons -->
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;600;700&display=swap" rel="stylesheet">
+    <script src="https://kit.fontawesome.com/yourfontawesomekit.js" crossorigin="anonymous"></script>
+    <!-- If you prefer, replace the script tag above with this line to use Font Awesome free CDN: -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css" />
+
+
+    <link rel="stylesheet" href="styles.css" />
+</head>
+
+<body class="bg-gray-50 text-gray-800">
+
+    <!-- navbar -->
+    <header class="sticky top-0 z-50 bg-white shadow-xl">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="flex justify-between items-center py-2">
+                <a href="index.html" class="text-3xl font-extrabold text-blue-900 tracking-tighter">
+                    <img src="pic/logo.png" class="h-16" alt="">
+                </a>
+
+            </div>
+        </div>
+    </header>
+
+    <section class="relative w-full h-[320px] flex items-center justify-center overflow-hidden 
+            bg-gradient-to-br from-[#0284C7] via-[#1E3A8A] to-[#0B1120]">
+
+        <!-- Soft Noise Texture -->
+        <div class="absolute inset-0 opacity-[0.15] bg-[url('https://i.imgur.com/bL0I0JY.png')] pointer-events-none">
+        </div>
+
+        <!-- Soft Glows -->
+        <div class="absolute top-20 left-20 w-96 h-96 bg-white/10 blur-[180px] rounded-full"></div>
+        <div class="absolute bottom-20 right-28 w-[500px] h-[500px] bg-yellow-400/20 blur-[200px] rounded-full"></div>
+
+        <!-- Floating Shapes -->
+        <div class="absolute top-1/3 left-1/4 w-32 h-32 border border-white/40 rounded-2xl rotate-45"></div>
+        <div class="absolute bottom-1/3 right-1/4 w-20 h-20 border border-white/50 rounded-full"></div>
+
+        <!-- Centered Content -->
+        <div class="relative z-20 text-center px-6">
+            <h1 class="text-5xl sm:text-6xl md:text-7xl font-extrabold text-white leading-tight">
+                Build a
+                <span class="text-transparent bg-clip-text bg-gradient-to-r from-yellow-300 via-orange-400 to-red-500">
+                    Stronger
+                </span>
+                Financial Future
+            </h1>
+
+            <p class="mt-6 text-xl sm:text-2xl text-white/80 max-w-2xl mx-auto leading-relaxed">
+                Bring clarity, confidence and growth to your financial journey.
+            </p>
+        </div>
+    </section>
+
+
+    <!-- form -->
+    <section class="relative py-20 overflow-hidden">
+
+        <!-- Background Shapes -->
+        <div class="absolute top-0 left-0 w-64 h-64 bg-blue-500/10 blur-3xl rounded-full"></div>
+        <div class="absolute bottom-0 right-0 w-[450px] h-[450px] bg-orange-400/10 blur-[200px] rounded-full"></div>
+
+        <!-- Decorative Lines -->
+        <div class="absolute inset-0 opacity-[0.15] bg-[url('https://grainy-gradients.vercel.app/noise.svg')]"></div>
+
+        <!-- Floating Shapes -->
+        <div
+            class="absolute top-10 right-20 w-24 h-24 bg-gradient-to-br from-orange-400 to-yellow-400 rounded-xl rotate-12 shadow-xl opacity-80">
+        </div>
+        <div
+            class="absolute bottom-20 left-20 w-16 h-16 bg-gradient-to-br from-blue-600 to-cyan-400 rounded-xl rotate-45 shadow-xl opacity-60">
+        </div>
+
+        <!-- CONTENT PLACEHOLDER -->
+
+        <!-- main form -->
+        <div class="app">
+
+            <!-- LEFT: progress & small preview -->
+            <div class="left">
+
+                <div class="progress-card">
+                    <div style="display:flex;align-items:center;justify-content:space-between;margin-bottom:12px">
+                        <div style="font-weight:700">Progress</div>
+                        <div class="muted" id="progressPercent">0%</div>
+                    </div>
+
+                    <div class="timeline" aria-hidden="true">
+                        <div class="step">
+                            <div class="badge" data-step="0"><i class="fa-solid fa-user"></i></div>
+                            <div class="label">Personal</div>
+                        </div>
+                        <div class="step">
+                            <div class="badge" data-step="1"><i class="fa-solid fa-users"></i></div>
+                            <div class="label">Family</div>
+                        </div>
+                        <div class="step">
+                            <div class="badge" data-step="2"><i class="fa-solid fa-bullseye"></i></div>
+                            <div class="label">Goals</div>
+                        </div>
+                        <div class="step">
+                            <div class="badge" data-step="3"><i class="fa-solid fa-wallet"></i></div>
+                            <div class="label">Expense</div>
+                        </div>
+                        <div class="step">
+                            <div class="badge" data-step="4"><i class="fa-solid fa-coins"></i></div>
+                            <div class="label">Income</div>
+                        </div>
+                        <div class="step">
+                            <div class="badge" data-step="5"><i class="fa-solid fa-house"></i></div>
+                            <div class="label">Assets</div>
+                        </div>
+                        <div class="step">
+                            <div class="badge" data-step="6"><i class="fa-solid fa-shield-halved"></i></div>
+                            <div class="label">Insurance</div>
+                        </div>
+                    </div>
+
+                    <div style="margin-top:14px;">
+                        <div class="muted" style="font-size:13px">Quick summary</div>
+                        <div style="display:flex;gap:8px;margin-top:10px;align-items:center">
+                            <img src="https://www.w3schools.com/howto/img_avatar.png" alt="sample"
+                                style="width:64px;border-radius:8px;border:1px solid var(--border)">
+                            <div>
+                                <div style="font-weight:700" id="miniName">—</div>
+                                <div class="muted" id="miniEmail">—</div>
+                                <div class="muted" id="miniInvest">Willing to invest: —</div>
+                            </div>
+                        </div>
+                    </div>
+
+                    <div style="margin-top:14px;display:flex;gap:8px">
+                        <button class="btn ghost" id="btnSaveLocal">Save</button>
+                        <button class="btn" id="btnClear"
+                            style="background:#fff;color:#ef4444;border:1px solid rgba(239,68,68,0.08)">Clear</button>
+                    </div>
+                </div>
+
+                <div class="card fade-in">
+                    <div style="display:flex;justify-content:space-between;align-items:center;margin-bottom:8px">
+                        <div>
+                            <div style="font-weight:700">Review snapshot</div>
+                            <div class="muted">Open review to see full summary</div>
+                        </div>
+                        <div><img src="https://way2pocket.com/assets/way2pocketlogo-JBicgPhH.png" alt="logo"
+                                style="height:44px;"></div>
+                    </div>
+                    <div style="margin-top:8px" class="muted">When finished click <b style="color:var(--accent-2)">Get
+                            your
+                            financial report</b></div>
+                </div>
+            </div>
+
+            <!-- RIGHT: Form -->
+            <div class="main">
+                <div class="card">
+                    <div class="form-header">
+                        <div class="form-title">
+                            <div
+                                style="width:56px;height:56px;border-radius:12px;background:linear-gradient(90deg,#eef2ff,#f0f9ff);display:grid;place-items:center">
+                                <img src="https://www.w3schools.com/howto/img_avatar.png" alt="sample"
+                                    style="width:40px;border-radius:8px;border:1px solid var(--border)">
+                            </div>
+                            <div>
+                                <h2>Client Onboarding Form</h2>
+                                <p class="muted">Fill these steps — we'll show a full review at the end.</p>
+                            </div>
+                        </div>
+
+                        <div style="display:flex;gap:10px;align-items:center">
+                            <div class="muted">Step <span id="stepNumber">1</span> / 7</div>
+                            <button class="btn ghost" id="btnPreview" title="Open review quickly"><i
+                                    class="fa-regular fa-eye"></i> Preview</button>
+                        </div>
+                    </div>
+
+                    <div class="form-viewport" id="viewport">
+
+                        <!-- STEP 0 — Personal -->
+                        <div class="step-panel active" data-step="0">
+                            <div style="display:flex;align-items:center;gap:18px">
+                                <div style="flex:1">
+                                    <div class="grid-2">
+                                        <div class="fld form-row">
+                                            <input id="name" placeholder=" " type="text" />
+                                            <label for="name">Full Name *</label>
+                                            <span class="error-text" id="err-name" style="display:none">Name is
+                                                required</span>
+                                        </div>
+                                        <div class="fld form-row">
+                                            <input id="dob" placeholder=" " type="date" />
+                                            <label for="dob">DOB *</label>
+                                            <span class="error-text" id="err-dob" style="display:none">Date of birth
+                                                required</span>
+                                        </div>
+                                    </div>
+
+                                    <div class="grid-2">
+                                        <div class="fld form-row">
+                                            <input id="mobile" placeholder=" " type="tel" />
+                                            <label for="mobile">Mobile No *</label>
+                                            <span class="error-text" id="err-mobile" style="display:none">Mobile is
+                                                required</span>
+                                        </div>
+                                        <div class="fld form-row">
+                                            <input id="email" placeholder=" " type="email" />
+                                            <label for="email">Email *</label>
+                                            <span class="error-text" id="err-email" style="display:none">Valid email
+                                                required</span>
+                                        </div>
+                                    </div>
+
+                                    <div class="fld form-row">
+                                        <textarea id="address" placeholder=" "></textarea>
+                                        <label for="address">Address</label>
+                                    </div>
+
+                                    <div style="display:flex;gap:12px;margin-top:10px;align-items:center">
+                                        <div class="fld" style="flex:1">
+                                            <select id="occupation" aria-label="Occupation">
+                                                <option value="">Occupation</option>
+                                                <option>Job</option>
+                                                <option>Business</option>
+                                                <option>Student</option>
+                                                <option>Other</option>
+                                            </select>
+                                            <!-- <label for="occupation">Occupation</label> -->
+                                        </div>
+
+                                        <div class="fld" style="width:140px">
+                                            <select id="gender">
+                                                <option value="">Gender</option>
+                                                <option>Male</option>
+                                                <option>Female</option>
+                                                <option>Other</option>
+                                            </select>
+                                            <!-- <label for="gender">Gender</label> -->
+                                        </div>
+                                    </div>
+
+                                </div>
+
+
+                            </div>
+
+                            <div class="actions">
+                                <button class="btn ghost" id="skipPersonal">Skip</button>
+                                <button class="btn primary" data-next>Next →</button>
+                            </div>
+                        </div>
+
+                        <!-- STEP 1 — Family -->
+                        <div class="step-panel" data-step="1">
+                            <div>
+                                <h3 style="margin-top:0; margin-bottom:20px;">Family Detail</h3>
+                                <div class="grid-2">
+                                    <div class="fld">
+                                        <input id="child1" placeholder=" " type="text" />
+                                        <label for="child1">Child 1 Name</label>
+                                    </div>
+                                    <div class="fld">
+                                        <input id="child1dob" placeholder=" " type="date" />
+                                        <label for="child1dob">Child 1 DOB</label>
+                                    </div>
+                                </div>
+
+                                <div class="grid-2" style="margin-top:8px">
+                                    <div class="fld">
+                                        <input id="child2" placeholder=" " type="text" />
+                                        <label for="child2">Child 2 Name</label>
+                                    </div>
+                                    <div class="fld">
+                                        <input id="child2dob" placeholder=" " type="date" />
+                                        <label for="child2dob">Child 2 DOB</label>
+                                    </div>
+                                </div>
+
+                                <div class="actions">
+                                    <button class="btn ghost" data-prev>← Back</button>
+                                    <button class="btn primary" data-next>Next →</button>
+                                </div>
+                            </div>
+                        </div>
+
+                        <!-- STEP 2 — Goals -->
+                        <div class="step-panel" data-step="2">
+                            <h3 style="margin-top:0; margin-bottom:20px;">Goal</h3>
+                            <div class="grid-3">
+                                <div class="fld">
+                                    <input id="goal_property_years" placeholder=" " type="number" />
+                                    <label for="goal_property_years">Purchase property (years)</label>
+                                </div>
+                                <div class="fld">
+                                    <input id="goal_property_cost" placeholder=" " type="number" />
+                                    <label for="goal_property_cost">Cost</label>
+                                </div>
+                                <div class="fld">
+                                    <input id="retirement_age" placeholder=" " type="number" />
+                                    <label for="retirement_age">Retirement Age</label>
+                                </div>
+                            </div>
+
+                            <div class="hint">Leave blank for goals not used.</div>
+
+                            <div class="actions">
+                                <button class="btn ghost" data-prev>← Back</button>
+                                <button class="btn primary" data-next>Next →</button>
+                            </div>
+                        </div>
+
+                        <!-- STEP 3 — Expense -->
+                        <div class="step-panel" data-step="3">
+                            <h3 style="margin-top:0; margin-bottom: 20px;">Expense Detail</h3>
+                            <div class="grid-2">
+                                <div class="fld">
+                                    <input id="household" placeholder=" " type="number" />
+                                    <label for="household">Household monthly expense</label>
+                                </div>
+                                <div class="fld">
+                                    <input id="entertainment" placeholder=" " type="number" />
+                                    <label for="entertainment">Entertainment monthly expense</label>
+                                </div>
+                            </div>
+
+                            <div class="grid-2">
+                                <div class="fld">
+                                    <input id="medical" placeholder=" " type="number" />
+                                    <label for="medical">Medical monthly expense</label>
+                                </div>
+                                <div class="fld">
+                                    <input id="education" placeholder=" " type="number" />
+                                    <label for="education">Education monthly expense</label>
+                                </div>
+                            </div>
+
+                            <div class="actions">
+                                <button class="btn ghost" data-prev>← Back</button>
+                                <button class="btn primary" data-next>Next →</button>
+                            </div>
+                        </div>
+
+                        <!-- STEP 4 — Income -->
+                        <div class="step-panel" data-step="4">
+                            <h3 style="margin-top:0; margin-bottom:20px;">Income Detail</h3>
+                            <div class="fld">
+                                <input id="income" placeholder=" " type="number" />
+                                <label for="income">Monthly income *</label>
+                                <span class="error-text" id="err-income" style="display:none">Monthly income
+                                    required</span>
+                            </div>
+
+                            <div class="actions">
+                                <button class="btn ghost" data-prev>← Back</button>
+                                <button class="btn primary" data-next>Next →</button>
+                            </div>
+                        </div>
+
+                        <!-- STEP 5 — Assets & Liability -->
+                        <div class="step-panel" data-step="5">
+                            <h3 style="margin-top:0; margin-bottom:20px;">Asset & Liability</h3>
+                            <div class="grid-2">
+                                <div class="fld">
+                                    <input id="fixed_assets" placeholder=" " type="number" />
+                                    <label for="fixed_assets">Fixed asset value</label>
+                                </div>
+                                <div class="fld">
+                                    <input id="liquid_assets" placeholder=" " type="number" />
+                                    <label for="liquid_assets">Liquid asset value</label>
+                                </div>
+                            </div>
+
+                            <div style="margin-top:10px">
+                                <div class="muted">Loans</div>
+                                <div class="grid-3" style="margin-top:8px">
+                                    <div class="fld"><input id="home_loan" placeholder=" " type="number"><label>Home
+                                            loan -
+                                            principal</label></div>
+                                    <div class="fld"><input id="home_rate" placeholder=" " type="number"><label>Interest
+                                            rate (%)</label></div>
+                                    <div class="fld"><input id="home_term" placeholder=" " type="number"><label>Term
+                                            (years)</label></div>
+                                </div>
+                            </div>
+
+                            <div class="actions">
+                                <button class="btn ghost" data-prev>← Back</button>
+                                <button class="btn primary" data-next>Next →</button>
+                            </div>
+                        </div>
+
+                        <!-- STEP 6 — Insurance & Willing to invest -->
+                        <div class="step-panel" data-step="6">
+                            <h3 style="margin-top:0; margin-bottom:20px;">Insurance & Willing to Invest</h3>
+                            <div class="grid-2">
+                                <div class="fld">
+                                    <input id="life_cover" placeholder=" " type="number" />
+                                    <label for="life_cover">Total life insurance cover</label>
+                                </div>
+                                <div class="fld">
+                                    <input id="health_cover" placeholder=" " type="number" />
+                                    <label for="health_cover">Health insurance cover</label>
+                                </div>
+                            </div>
+
+                            <div style="margin-top:12px">
+                                <div class="fld">
+                                    <input id="willing_invest" placeholder=" " type="number" />
+                                    <label for="willing_invest">How much you want to invest monthly</label>
+                                </div>
+                            </div>
+
+                            <div class="actions">
+                                <button class="btn ghost" data-prev>← Back</button>
+                                <button class="btn secondary" id="btnReview">Get your financial report</button>
+                            </div>
+                        </div>
+
+                    </div>
+                </div>
+
+                <div style="display:flex;gap:12px;justify-content:flex-end">
+                    <button class="btn ghost" id="btnOpenReviewSmall">Open Review</button>
+                </div>
+            </div>
+        </div>
+
+    </section>
+
+
+    <!-- REVIEW MODAL / FULLPAGE -->
+    <div class="review-full" id="reviewModal">
+        <div class="review-card fade-in" role="dialog" aria-modal="true">
+            <div class="review-head">
+                <div>
+                    <h3>Review your data</h3>
+                    <div class="muted" style="font-size:13px">Check the summary below. You can print or export as PDF
+                        from your browser.</div>
+                </div>
+
+                <div style="display:flex;gap:8px;align-items:center">
+                    <button class="btn ghost" id="btnCloseReview"><i class="fa-regular fa-circle-xmark"></i>
+                        Close</button>
+                    <button class="btn primary" id="btnPrint"><i class="fa-solid fa-print"></i> Print</button>
+                    <button class="btn secondary" id="btnExport"><i class="fa-solid fa-download"></i> Export</button>
+                </div>
+            </div>
+
+            <div class="review-grid" id="reviewGrid">
+                <!-- sections will be injected here -->
+            </div>
+
+            <div class="review-actions">
+                <button class="btn ghost" id="btnEditFromReview">Edit</button>
+                <button class="btn primary" id="btnConfirmSubmit">Confirm & Submit</button>
+            </div>
+        </div>
+    </div>
+
+    <!-- footer -->
+    <footer class="bg-gray-900 text-white py-12">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="grid grid-cols-1 md:grid-cols-4 gap-8">
+                <div>
+                    <h3 class="text-xl font-extrabold money-green mb-4">Way2Pocket</h3>
+                    <p class="text-gray-400 mb-4">Your path to financial clarity and prosperity.</p>
+                    <div class="flex space-x-4">
+                        <a href="https://www.facebook.com/way2pocketpvtltd/"
+                            class="text-gray-400 hover:text-white transition duration-200">
+                            <i class="fab fa-facebook-f"></i>
+                        </a>
+                        <!-- <a href="#" class="text-gray-400 hover:text-white transition duration-200">
+                            <i class="fab fa-twitter"></i>
+                        </a> -->
+                        <a href="https://www.linkedin.com/company/way2pocket/?originalSubdomain=in"
+                            class="text-gray-400 hover:text-white transition duration-200">
+                            <i class="fab fa-linkedin-in"></i>
+                        </a>
+                        <a href="https://www.instagram.com/way2pocket/"
+                            class="text-gray-400 hover:text-white transition duration-200">
+                            <i class="fab fa-instagram"></i>
+                        </a>
+                    </div>
+                </div>
+                <div>
+                    <h4 class="text-lg font-semibold mb-4">Quick Links</h4>
+                    <ul class="space-y-2">
+                        <li><a href="#about" class="text-gray-400 hover:text-white transition duration-200">About Us</a>
+                        </li>
+                        <li><a href="#services"
+                                class="text-gray-400 hover:text-white transition duration-200">Services</a></li>
+                        <li><a href="#why-choose-us" class="text-gray-400 hover:text-white transition duration-200">Why
+                                Choose Us</a></li>
+                        <li><a href="#faq" class="text-gray-400 hover:text-white transition duration-200">FAQ</a></li>
+                    </ul>
+                </div>
+                <div>
+                    <h4 class="text-lg font-semibold mb-4">Services</h4>
+                    <ul class="space-y-2">
+                        <li><a href="#net-worth" class="text-gray-400 hover:text-white transition duration-200">Net
+                                Worth Calculation</a></li>
+                        <li><a href="#budget" class="text-gray-400 hover:text-white transition duration-200">Budget
+                                Planning</a></li>
+                        <li><a href="#loan" class="text-gray-400 hover:text-white transition duration-200">Loan
+                                Analysis</a></li>
+                        <li><a href="#estate" class="text-gray-400 hover:text-white transition duration-200">Estate
+                                Planning</a></li>
+                    </ul>
+                </div>
+                <div>
+                    <h4 class="text-lg font-semibold mb-4">Contact</h4>
+                    <ul class="space-y-3">
+
+                        <!-- Email -->
+                        <li class="flex items-center space-x-3">
+                            <i class="fas fa-envelope text-gray-400 text-lg"></i>
+                            <a href="mailto:info@way2pocket.com"
+                                class="text-gray-400 hover:text-white transition duration-200">
+                                info@way2pocket.com
+                            </a>
+                        </li>
+
+                        <!-- Phone -->
+                        <li class="flex items-center space-x-3">
+                            <i class="fas fa-phone-alt text-gray-400 text-lg"></i>
+                            <a href="tel:919861686649" class="text-gray-400 hover:text-white transition duration-200">
+                                +91 9861686649
+                            </a>
+                        </li>
+
+                        <!-- Location -->
+                        <li class="flex items-center space-x-3">
+                            <i class="fas fa-map-marker-alt text-gray-400 text-lg"></i>
+                            <span class="text-gray-400">
+                                Bhubaneswar, 751002
+                            </span>
+                        </li>
+
+                    </ul>
+                </div>
+
+
+            </div>
+            <div class="border-t border-gray-800 mt-8 pt-8 text-center">
+                <p class="text-gray-400">
+                    &copy; <span id="currentYear"></span> Way2Pocket. All rights reserved.
+                </p>
+            </div>
+        </div>
+    </footer>
+    <script src="script.js"></script>
+</body>
+
+</html>
